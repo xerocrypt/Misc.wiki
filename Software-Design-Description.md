@@ -17,13 +17,17 @@ Contents
 
 ### 1. Introduction
 Purpose
+
 Scope
+
 Context
+
 Summary
 
 
 ### 2. Context Viewpoint
 Stakeholders
+
 Design Concerns
 
 

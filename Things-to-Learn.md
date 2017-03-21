@@ -9,7 +9,7 @@
 
 ## Notes
 **SOLID Principles of Software Design:** You don't really need to memorise the acronym or individual definitions. The important thing to know is that they're principles of well-designed software, and principles to determine how code is structured for maintainability and testability of software modules.
-[My page of this is here...](https://xerocrypt.github.io/articles/solid.html)
+[My page on this is here...](https://xerocrypt.github.io/articles/solid.html)
 
 **Agile Development:** Ideally we start with a Software Requirements Specification, from which we establish an iteration with a set of required features. For each feature we should have user stories, with associated development tasks to be assigned to team members. Every user story and task should be traceable to the relvant feature.
 I strongly recommend looking at TFS or Team Services to see this in action.

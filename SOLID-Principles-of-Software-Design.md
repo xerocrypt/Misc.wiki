@@ -35,3 +35,9 @@ This information hiding is referred to as 'encapsulation'.
 
 
 ## Dependency inversion principle
+A program should depend upon abstractions instead of depending on concretions. In other words, the program should be dependent on the higher-level stuff instead of the low-level components. It's easy to see why.
+Everything should be determined on what the abstractions specify the program should do.
+ 
+In practice this refers to the decoupling or loose coupling of software modules. This is referred to as 'dependency inversion' because it inverts the way people think about object-oriented programming.
+Traditionally the higher-level functioning of a program depend on the lower level components that perform tasks. A defect in the lower-level could therefore break the high-level functions. Plus it limits the potential for re-using modules.
+One way to solve this is to add a mediation layer (or interface) between the high and low-level components.

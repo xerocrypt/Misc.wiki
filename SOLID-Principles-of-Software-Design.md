@@ -1,6 +1,11 @@
 Most of the code here follows the SOLID principles of software design.
 
+
 ## Single responsibility principle
+Robert C. Martin explains this principle with the statement: 'A class should have only one reason to change.'. What it actually means is that each module or function should have only one specific responsibility, and it should be encapsulated.
+
+An ideal program is designed so that every function or method does something very specific, and we avoid creating a function that does multiple things. This is one of the ways to make code more readable. A class should perform one function type only.
+
 
 ## Open/closed principle
 Basically means it should be possible to modify or extend the behaviour of a module without changing its source code. If a module is 'open' it could be extended to accommodate additional data structures. If the module is 'closed' it has a stable and defined behaviour. Modules 'should be open for extension but closed for modification', as the Wikipedia entry states. The following rules are also stated:

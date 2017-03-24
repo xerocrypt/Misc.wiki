@@ -24,5 +24,14 @@ Another general rule is derived classes shouldn't throw exceptions if their base
 
 
 ## Interface segregation principle
+Apparently 'many client-specific interfaces are better than one general-purpose interface'. I think it refers to having multiple entry points, each for something specific. If the other principles are followed, it should be more straightforward to trace the code for each entry point and modify it as required. The other idea here is that clients shouldn't have dependencies on components it doesn't use.
+ 
+This principle is applied by breaking down large interfaces into smaller specific ones.
+Say, for example, we have a large interface. A problem with that interface could break the interoperability with clients that don't use the affected part of that interface. Conversely, if the interface was broken down into smaller interfaces, the problem would be isolated and would have more limited effects on the clients.
+
+This principle also creates layers of abstraction to reduce dependencies. You could design the software to have interfaces and implementation classes - interfaces describe the intention, and implementation classes perform the intended task.
+If this principle is followed, a developer shouldn't need to be concerned with the details of how a feature works, but only with what the feature does. The developer should be able to make use of the function/component purely by its interface. The implementation could also be changed without breaking the software.
+This information hiding is referred to as 'encapsulation'.
+
 
 ## Dependency inversion principle

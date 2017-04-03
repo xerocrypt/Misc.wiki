@@ -12,3 +12,12 @@ Code for Microsoft's Web API. This is taken from a project in which data is retu
 
 
 ## Web Service
+
+## Reference and Documentation
+[Application Lifecycle Management](https://github.com/xerocrypt/Misc/wiki/Application-Lifecycle-Management)
+
+[ASP.NET MVC](https://github.com/xerocrypt/Misc/wiki/ASP.NET-MVC)
+
+[Refactoring Code](https://github.com/xerocrypt/Misc/wiki/Refactoring-Code)
+
+

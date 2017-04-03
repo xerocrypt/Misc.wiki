@@ -19,7 +19,14 @@ Instead of accessing fields directly, methods (commonly named 'get' and 'set') a
 
 
 ## Abstract Class and Interface Conversion, or Extract Interface
-A new interface can be created containing members extracted from a class.
+Creates a new source file containing interface, populated with selected public members. This is useful if multiple classes have a set of members in common.
+
+
+## Remove Parameters
+Remove parameter from method and its declaration.
+
+
+## Reorder Parameters
 
 
 ## ReSharper

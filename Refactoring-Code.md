@@ -11,6 +11,10 @@ This is a term for restructuring code without affecting its behaviour, in order 
 To intelligently rename an object within the code. This option often appears automatically when renaming a class in Visual Studio anyway, to ensure all instances of that name are updated accordingly.
 
 
+## Field Encapsulation
+Instead of accessing fields directly, methods (commonly named 'get' and 'set') are created for reading and writing to the fields. Typically a field is set as private, while the method accessing it is public. Using this technique, a programmer could limit the actions performed on the field.
+
+
 ## Method Extraction
 
 

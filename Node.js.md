@@ -15,9 +15,13 @@ The server-side code for this is simple. First line imports the http module:
 The following lines create the server using `createServer()`. Within this, we want to define the server response for client browsers starting a session on port 8090:
 
 `http.createServer(function (request, response)`
+
 `{`
+
     `response.writeHead(200, {'Content-Type': 'text/plain'});`
+
     `response.end('Hello World\n');`
+
 `}).listen(8090);`
 
 Also, we might want a response sent to the command line to indicate the server is started:
@@ -31,6 +35,7 @@ Here I have two files: _file-op.js_ server-side script, and the _serverdata.txt_
 This time we import both the http and filesystem (fs) modules:
 
 `var http = require("http");`
+
 `var fs = require("fs");`
 
 
@@ -41,9 +46,13 @@ And specify the file to read:
 And this time, the HTTP response is defined as the contents of <i>serverdata.txt</i>:
             
 `http.createServer(function (request, response)`
+
 `{`
+
     `response.writeHead(200, {'Content-Type': 'text/plain'});`
+
     `response.end(data.toString());`
+
 `}).listen(8090);`
 
 

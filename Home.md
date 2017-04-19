@@ -2,10 +2,11 @@ Miscellaneous source files go here. See other repos for specific projects.
 
 
 ## AD Authentication
-Controller and model for Active Directory authentication by LDAP lookup. Most the logic is in the model layer.
+ASP.NET MVC 5 controller and model for Active Directory authentication. Performs an LDAP lookup.
 
 
 ## NodeJS
+Examples for creating a Node.js server, and a Node.js Express project that uses JSON for persistent data storage.
 
 
 ## Web API
@@ -13,6 +14,8 @@ Code for Microsoft's Web API. This is taken from a project in which data is retu
 
 
 ## Web Service
+A Web Service template that follows the SOLID principles of software design. It consists of the API, WS helper and three data access components that form the data response.
+
 
 ## Reference and Documentation
 [Application Lifecycle Management](https://github.com/xerocrypt/Misc/wiki/Application-Lifecycle-Management)

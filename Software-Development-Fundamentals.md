@@ -18,7 +18,7 @@
 * Creating classes that hide implementation details, using interface and access modifiers.
 
 ## General Software Development
-* Application Lifecycle management
+* [Application Lifecycle Management](https://github.com/xerocrypt/Misc/wiki/Application-Lifecycle-Management)
 * Software testing
 * Interpreting application specifications
 * Reading application specifications and translating them. Selecting the appropriate application type and components.
@@ -28,7 +28,7 @@
 
 ## Web Applications
 * HTML, CSS and JavaScript
-* ASP.NET Web application development
+* [ASP.NET Web application development](https://github.com/xerocrypt/Misc/wiki/ASP.NET-MVC)
 * Page lifecycle, event model, state management and client/server-side programming.
 * Web hosting
 * Virtual directories and deploying Web applications on IIS.

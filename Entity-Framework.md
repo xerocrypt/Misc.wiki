@@ -15,7 +15,7 @@ Exists within the _System.Data.Entity_ namespace, _DbModelBuilder_ maps classes 
 Sending Data to Stored Procedures
 The following code is found in _[DatabaseName].Context.cs_:
 
-public virtual ObjectResult<prStoredProcedure_Result> prStoredProcedure(Nullable<int> noOfDays)
+`public virtual ObjectResult<prStoredProcedure_Result> prStoredProcedure(Nullable<int> noOfDays)`
 
 `{`
 

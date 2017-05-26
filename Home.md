@@ -23,5 +23,3 @@ A Web Service template that follows the SOLID principles of software design. It 
 [ASP.NET MVC](https://github.com/xerocrypt/Misc/wiki/ASP.NET-MVC)
 
 [Refactoring Code](https://github.com/xerocrypt/Misc/wiki/Refactoring-Code)
-
-

@@ -52,12 +52,19 @@ The first creates an additional instance of the WebTorrent client, just in case 
 And we need to start the second instance of WebTorrent.
 
 `client.add(magnetURI, function (torrent)`
+
 `{`
+
 `var server = torrent.createServer()`
+
 `server.listen(43020)`
+
 `// access individual files at http://localhost:<port>/<index>`
+
 `server.close()`
+
 `client.destroy()`
+
 `})`
 
 Turns out you can only declare one instance of WebTorrent, as the whole thing stops working if there are two. It works better if another client is added to the current WebTorrent instance.

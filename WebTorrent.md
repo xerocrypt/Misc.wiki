@@ -29,13 +29,14 @@ First a new instance of WebTorrent() is declared as the 'client'. Just in case t
 
 Next we have an event listener for the download entry field and button, so when the Download button is clicked the contents of the text box is set as variable torrentId.
 The following line seens to initialise the instance of WebTorrent using the client.add API call. To this, torrentId and onTorrent are passed - the latter variable is returned by function onTorrent().
-client.add(torrentId, onTorrent)
+`client.add(torrentId, onTorrent)`
 
 The onTorrent() function waits for a completion message from torrent.on, and each file received is pushed into the page's 'mediacontainer' element.
 
 To this I've added 'Stop' and 'Pause' controls, but adding buttons and event handlers that call the following functions:
-function pauseServer(torrent) { torrent.pause() }
-function stopServer(torrent) { client.destroy() }
+`function pauseServer(torrent) { torrent.pause() }`
+
+`function stopServer(torrent) { client.destroy() }`
 
 The torrent.pause() function stops the client from adding further connections, while client.destroy() removes the current instance of the WebTorrent client.
 
@@ -44,8 +45,10 @@ The torrent.pause() function stops the client from adding further connections, w
 For WebTorrent to actually work for social networking and video publishing, the Web application would also require a server component to stream files to requesting peers.
 
 In my code, I'll add another two variables at the top of the JavaScript section.
-var client2 = new WebTorrent()
-var magnetURI = 'magnet: ...'
+
+`var client2 = new WebTorrent()`
+
+`var magnetURI = 'magnet: ...'`
 
 The first creates an additional instance of the WebTorrent client, just in case the server requires it. After that, the magnetURI determines the local server address.
 

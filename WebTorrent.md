@@ -34,6 +34,7 @@ The following line seens to initialise the instance of WebTorrent using the clie
 The onTorrent() function waits for a completion message from torrent.on, and each file received is pushed into the page's 'mediacontainer' element.
 
 To this I've added 'Stop' and 'Pause' controls, but adding buttons and event handlers that call the following functions:
+
 `function pauseServer(torrent) { torrent.pause() }`
 
 `function stopServer(torrent) { client.destroy() }`

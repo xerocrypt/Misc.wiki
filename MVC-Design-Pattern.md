@@ -1,5 +1,7 @@
 Basic Project Template
 
+Unit Testing Project
+
 Active Directory Authentication
 
 View Control Layer

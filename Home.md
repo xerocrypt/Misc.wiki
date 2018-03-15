@@ -21,6 +21,11 @@ A Web Service template that follows the SOLID principles of software design. It 
 Currently uses a modified version of the WebTorrent official example to demonstrate the browser-based torrent peer.
 
 
+## JavaScript Libraries
+* Leaflet.js
+* Node.js
+
+
 ## Reference and Documentation
 [Application Lifecycle Management](https://github.com/xerocrypt/Misc/wiki/Application-Lifecycle-Management)
 

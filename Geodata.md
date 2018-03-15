@@ -1,6 +1,8 @@
 In this repository:
 * Offline Maps Demo
-* Kyoto Companion
 
+
+Uses:
 * jQuery
 * Leaflet.js
+* Mobile Atlas Creator

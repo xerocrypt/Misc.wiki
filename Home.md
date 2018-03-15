@@ -22,6 +22,9 @@ Currently uses a modified version of the WebTorrent official example to demonstr
 
 
 ## JavaScript Libraries
+* amCharts
+* ChartJS
+* jQuery
 * Leaflet.js
 * Node.js
 

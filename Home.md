@@ -25,7 +25,7 @@ Currently uses a modified version of the WebTorrent official example to demonstr
 * amCharts
 * ChartJS
 * jQuery
-* Leaflet.js
+* [Leaflet.js](https://github.com/xerocrypt/Misc/wiki/Geodata)
 * Node.js
 
 

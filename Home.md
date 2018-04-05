@@ -1,12 +1,23 @@
-Miscellaneous source files go here. See other repos for specific projects.
+This repository is where miscellaneous code, tutorials and examples are published. Visit the other repositories for specific projects.
 
 
 ## AD Authentication
 ASP.NET MVC 5 controller and model for Active Directory authentication. Performs an LDAP lookup.
 
 
+## Documentation Patterns
+
+
 ## NodeJS
 Examples for creating a Node.js server, and a Node.js Express project that uses JSON for persistent data storage.
+
+
+## SQL-Server
+Some template SQL scripts.
+
+
+## Offline Map
+Uses mapping data generated in Mobile Atlas Creator, and the Leaflet.js API for manipulating the map views.
 
 
 ## Web API

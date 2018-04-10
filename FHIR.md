@@ -58,3 +58,11 @@ The API has the following components:
 The following NuGet packages are available within Visual Studio:
 
 Installing these will give the assembly references, plus specifications.zip and validation.zip archives in the project directory. The specifications contain the schema files for each message type. In that folder, the fhir-all.xsd file contains pointers to all the message type schema files.
+
+## FHIR Test Data
+**Servers:**
+http://stu3.test.pyrohealth.net/fhir
+
+**Test Patient IDs:**
+2362616
+2457291

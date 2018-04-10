@@ -64,6 +64,10 @@ Installing these will give the assembly references, plus specifications.zip and 
 
 http://stu3.test.pyrohealth.net/fhir
 
+https://fhirtest.uhn.ca
+
+http://hapi.fhir.org/baseDstu3
+
 **Test Patient IDs:**
 
 2362616

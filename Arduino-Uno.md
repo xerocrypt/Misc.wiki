@@ -23,25 +23,37 @@ Available from the official site (linked here), the Arduino IDE is a simple edit
 The following is the typical program structure:  
 
 This is what the IDE presents us with whenever a new file is opened. Each program starts with a setup() function, which executes whenever the reset button is pressed or there's a reset signal to the processor. This function appears to poll the serial interface at 9,600 times per second.
+
 <code>
 void setup()
 {
+
 // initialize serial communication at 9600 bits per second:
+
 Serial.begin(9600);
+
 }
 </code>
 The difference between this and a conventional C++ program is we use 'void loop()' instead of 'void main()' for our main code. This is because we're doing event-driven programming, where we want the microcontroller to continue looping through the same routine until there is a hardware interrupt. If we wanted a program to execute just once, the main section can be placed in setup() instead.
 
 Let's look at the setup function for the Ethernet programming example:
+
 <code>
 void setup()
+
 {
+
 Ethernet.begin(mac, ip, myDns, gateway, subnet);
+
 server.begin();
+
 Serial.begin(9600);
+
 while (!Serial) {;}
+
 }
 </code>
+
 We can read from a GPIO pin and manipulate the input as a value. e.g.
 int sensorValue = analogRead(A0);
 Serial.println(sensorValue);
@@ -52,31 +64,50 @@ After coding we use the Verify/Compile operation to create a binary. This will b
 A Couple of My Own Lame Examples
 
 Just to try it out, I added a program that adds, subtracts, multiplies and divides two integers. The main code is in the setup() function.
+
 <code>
 void setup() {
+
 // put your setup code here, to run once:
+
 Serial.begin(9600);
 
 int firstNum = 124;
+
 int secondNum = 1334;
+
 int summed = firstNum + secondNum;
+
 int multiplied = firstNum * secondNum;
+
 int divided = secondNum / firstNum;
+
 int subtracted = secondNum - firstNum;
 
 Serial.println("Summed: ");
+
 Serial.println(summed);
+
 Serial.println("Multiplied: ");
+
 Serial.println(multiplied);
+
 Serial.println("Divided: ");
+
 Serial.println(divided);
+
 Serial.println("Subtracted: ");
+
 Serial.println(subtracted);
+
 }
+
 
 void loop()
 {
+
 }
+
 </code>
 
 All I needed to do was click the 'Verify/Compile' option, wait about 20 seconds and get a compiler message giving some info about the created image:
@@ -89,28 +120,47 @@ The program is then ready to be uploaded - that is, the image is copied to the c
 Another simple example uses the integrated LED to signal my name in Morse code. An abbreviated version of the code:
 
 <code>
+
 void setup() {
+
 // initialize the integrated LED
+
 pinMode(LED_BUILTIN, OUTPUT);
+
 }
 
 void loop() {
+
 // This is a dash
+
 digitalWrite(LED_BUILTIN, HIGH);
+
 delay(200);
+
 digitalWrite(LED_BUILTIN, LOW);
+
 Serial.print("-");
+
 
 // This is also a dash
+
 digitalWrite(LED_BUILTIN, HIGH);
+
 delay(200);
+
 digitalWrite(LED_BUILTIN, LOW);
+
 delay(50);
+
 Serial.print("-");
 
+
 // This is a space
+
 delay(100);
+
 Serial.print(" ");
+
 [...]
 }
 </code>

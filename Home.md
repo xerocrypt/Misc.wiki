@@ -1,16 +1,6 @@
-This repository is where miscellaneous code, tutorials and examples are published. Visit the other repositories for specific projects.
+This repository contains miscellaneous code, tutorials and examples. Visit the other repositories for specific projects.
 
-
-## AD Authentication
-ASP.NET MVC 5 controller and model for Active Directory authentication. Performs an LDAP lookup.
-
-
-## Documentation Patterns
-
-
-## NodeJS
-Examples for creating a Node.js server, and a Node.js Express project that uses JSON for persistent data storage.
-
+[[Application Lifecycle Management|Application Lifecycle Management]]
 
 ## SQL-Server
 Some template SQL scripts.

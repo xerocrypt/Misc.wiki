@@ -1,16 +1,16 @@
-The  ‘Application Lifecycle Management’ (ALM) event hosted by the [Visual Studio UK Team](https://blogs.msdn.microsoft.com/visualstudiouk) was mainly a demonstration of Team Foundation Server and Team Services. I’ve been using both (as well as Visual Studio Ultimate and Azure virtual networking) for a couple of years for work-related things and personal projects.
+This information is based on the workflow outlined in Microsoft's Team Foundation Server.
 
 Microsoft has two Application Lifecycle Management products: Team Services, which is hosted and provided by Microsoft, and Team Foundation Server, which is the on-premises installation. Both are very much the same thing, but new features are added to Team Services before they’re included with TFS. Anyone with an MSDN account can get some hands-on experience with Team Services (available features might depend on the subscription).
 
-Team Services and TFS provide a portal through which teams involved in the development lifecycle can communicate and manage projects, from requirements specification to release and maintainance. To demonstrate this, the Microsoft people took some prepared code for a simple Web application, and went through what would be the development lifecycle in Team Services before deploying it as an Azure application.
+Team Services and TFS provide a portal through which teams involved in the development lifecycle can communicate and manage projects, from requirements specification to release and maintainance.
 
 
 ## Code
-At the core of a project are the source files and directories themselves, which can be viewed under the ‘_Explorer_’ tab. Basically everything that’s posted by developers through the version control system is viewable here – this should therefore be the definitive version of the source code.
+At the core of a project are the source files themselves, which can be viewed under the '_Explorer_' tab in TeamFoundation Server's Web portal. TFS should always host the definitive version of a project's source code (it _is_ a version control system), though users could browse the project history to view code changes and earlier versions of the code.
 
 The ‘_Compare_’ link should open two windows, enabling the source of two versions to be compared line-by-line. Comments that developers made when pushing their code to the server can be viewed by clicking the ‘_History_’ link.
 
-For version control, Git and Team Foundation Version Control (TFVC) are supported, and both can be used in the same project – theoretically a project could be cloned from a Git repo and pushed onto TFS or Team Services. There is also better integration with GitHub, so fit should be easier to take existing published code and push it to TFS. Apparently Microsoft has deprecated support for Subversion.
+For version control, Git and Team Foundation Version Control (TFVC) are supported, and both can be used in the same project – theoretically a project could be cloned from a Git repo and pushed onto TFS or Team Services. There is also better integration with GitHub, so it should be easier to take existing published code and push it to TFS. Apparently Microsoft has deprecated support for Subversion.
 
 
 ## Work
@@ -47,7 +47,7 @@ TFS and Team Services support load testing. To some extent, the load test can be
 
  
 ## Release
-The last I checked, this feature is only available in Team Services. It is closely related to ‘build definitions’, and is used for actually deploying the built projects when certain criteria are met and the build has been approved. Like builds, deployments can also be continuous, performed whenever changes are made to the project.
+This feature is closely related to ‘build definitions’, and is used for actually deploying the built projects when certain criteria are met and the build has been approved. Like builds, deployments can also be continuous, performed whenever changes are made to the project.
 
 A deployment task is added as a step in the build definition. The target deployment platform is called a ‘Service Endpoint’. When setting up an Azure instance as a Service Endpoint, the details are copied from its certificate.
 Microsoft has now changed this a little, so the product can be built and packaged, following the build steps mentioned earlier, without deploying it immediately after. Deployment types can be queued, so that one release would have to be tested and approved before the next build is deployed. We could also choose which environment to push a release to.

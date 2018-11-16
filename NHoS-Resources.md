@@ -12,3 +12,6 @@ https://packagecloud.io/nhsbuntu/nhs-smartcards
 
 NHoS Identity Agent (Python Scripts)
 https://github.com/nhos-project/nhos-nhs-identity-agent
+
+ISO Build Scripts and Configuration
+https://github.com/nhos-project/live-build-config

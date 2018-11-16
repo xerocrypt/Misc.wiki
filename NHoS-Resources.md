@@ -9,3 +9,6 @@ https://github.com/nhos-project/nhos.openhealthhub.org
 
 NHSbuntu SmartCard Debian packages:
 https://packagecloud.io/nhsbuntu/nhs-smartcards
+
+NHoS Identity Agent (Python Scripts)
+https://github.com/nhos-project/nhos-nhs-identity-agent

@@ -1,36 +1,34 @@
 ## Class, Method, Variable and Property Naming
+As anyone who's tried to analyse the output of a decompiler would attest, the descriptive naming of objects within the code makes a huge difference to its readability. This principle should also be applied to classes, methods, variables and other objects when creating a program, so the names are descriptive of the objects' purpose and function. This will be important as we refactor code.
 
 
-## Single responsibility principle
-Robert C. Martin explains this principle with the statement: 'A class should have only one reason to change.'. What it actually means is that each module or function should have only one specific responsibility, and it should be encapsulated.
+## Single or Limited Responsibility Methods
+A method or function should do one thing only, and a single responsibility. Structuring code this way should make it easier to test each unit in isolation (when loose-coupling is applied), and it should be easier to extend or modify the code without inadvertently affecting the overall behaviour of the program.
+In an existing project, I'm looking at methods for units of operation that could be extracted out. There is a 'Quifck Actions and Refactorings...' feature in Visual Studio that can do this for us.
 
-An ideal program is designed so that every function or method does something very specific, and we avoid creating a function that does multiple things. This is one of the ways to make code more readable. A class should perform one function type only.
 
+## Open/Closed Principle - Maker of Things Visible and Invisible
+This SOLID principle states that a unit should be closed to modification but open for extension. The idea behind this is that developers should extend existing classes, methods and functions, instead of modifying them, when implementing new features.
+A good reason for this is that the existing program is dependent on code that already exists, and therefore modifications come with a high risk of introducing defects. Secondly, the practice of extending existing methods helps us to avoid the duplication of code.
 
-## Open/closed principle
-Basically means it should be possible to modify or extend the behaviour of a module without changing its source code. If a module is 'open' it could be extended to accommodate additional data structures. If the module is 'closed' it has a stable and defined behaviour. Modules 'should be open for extension but closed for modification', as the Wikipedia entry states. The following rules are also stated:
-
-* A module is considered open if it can be extended.
-* A module is closed if it's available to use by other modules, and has a well-defined and stable description.
-
-Basically this expands on the principle of single responsibility, the two being a guide to the proper design of a module. It should be possible to create multiple instances of a 'closed' module as an abstract base class.
-
+What does this mean in practice, though? Any class that could be re-used should be instantiated as a base class for whatever extends it. Visual Studio already does this by default with commonly-implemented features, such as MVC controllers. Let's look at a WebAPI controller that I've recently refactored:
 
 ![](https://github.com/xerocrypt/xerocrypt.github.io/blob/master/articles/images/solid-cs/extending-apicontroller-base.png)
 
 
+As we can see, GetLookupDataController is a class that's derived from ApiController, and everything visible here is really an extension of that base class. Whenever we want to add a new WebAPI controller to the program, we declare the same ApiController instead of duplicating it under a different name.
 
+I can provide an even simpler illustration of this principle at work: In my project I have a data structure called 'Item', which has three properties:
 
 ![](https://github.com/xerocrypt/xerocrypt.github.io/blob/master/articles/images/solid-cs/starting-item-class.png)
 
+What if I anticipated a feature request that involved a larger version of this data structure? In that case, I'd rename the 'Item' class as 'BaseItem':
 
 ![](https://github.com/xerocrypt/xerocrypt.github.io/blob/master/articles/images/solid-cs/base-item-class.png)
 
+I could then add another class containing the additional properties that extend BaseItem:
 
 ![](https://github.com/xerocrypt/xerocrypt.github.io/blob/master/articles/images/solid-cs/item-class-extensions.png)
-
-
-
 
 
 ## Liskov substitution principle

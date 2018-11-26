@@ -33,21 +33,8 @@ When executed, the software would construct this as a single data structure cont
 
 
 ## Liskov substitution principle
-This principle is essentially all about base classes and derived classes. A way to make code reusable, so the programmer isn't creating the same function multiple times. Instead, the programmer uses instances of a base class where needed.
- 
-'_if S is a subtype of T, then objects of type T in a program may be replaced with objects of type S without altering any of the desirable properties of that program_'.
- 
-Another general rule is derived classes shouldn't throw exceptions if their base classes don't. This is about being able to substitute a base class for a derived class, without modifying the base class. There should be no change in the program's behaviour is a base class is swapped for a derived class.
-
-`class FileOperations : IRead, IWrite, ISave`
-
-`{`
-
- `    // All three methods here`
-
-`}`
-
-
+This principle essentially seems an extension of the previous one. A derived class should implement all the functionality of its base class, without modifying whatever it's inherited. If the latter isn't the case, it's an indication that the base class violates the minimal-responsibility principle.
+In other words, a program's behaviour should remain unchanged if the reference to a base class was substituted with a duplicate of its code.
 
 
 ## Interface segregation principle

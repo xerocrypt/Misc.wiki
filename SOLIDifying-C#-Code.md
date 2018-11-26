@@ -69,3 +69,15 @@ Everything should be determined on what the abstractions specify the program sho
 In practice this refers to the decoupling or loose coupling of software modules. This is referred to as 'dependency inversion' because it inverts the way people think about object-oriented programming.
 Traditionally the higher-level functioning of a program depend on the lower level components that perform tasks. A defect in the lower-level could therefore break the high-level functions. Plus it limits the potential for re-using modules.
 One way to solve this is to add a mediation layer (or interface) between the high and low-level components.
+
+
+![](https://github.com/xerocrypt/xerocrypt.github.io/blob/master/articles/images/solid-cs/helper-before-injection.png)
+
+
+![](https://github.com/xerocrypt/xerocrypt.github.io/blob/master/articles/images/solid-cs/getdbreader-before-injection.png)
+
+
+![](https://github.com/xerocrypt/xerocrypt.github.io/blob/master/articles/images/solid-cs/getdbreader-with-interface.png)
+
+
+![](https://github.com/xerocrypt/xerocrypt.github.io/blob/master/articles/images/solid-cs/helper-with-injection.png)

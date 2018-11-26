@@ -1,3 +1,4 @@
+## Class, Method, Variable and Property Naming
 
 
 ## Single responsibility principle
@@ -14,6 +15,24 @@ Basically means it should be possible to modify or extend the behaviour of a mod
 
 Basically this expands on the principle of single responsibility, the two being a guide to the proper design of a module. It should be possible to create multiple instances of a 'closed' module as an abstract base class.
 
+
+![](https://github.com/xerocrypt/xerocrypt.github.io/blob/master/articles/images/solid-cs/extending-apicontroller-base.png)
+
+
+
+
+![](https://github.com/xerocrypt/xerocrypt.github.io/blob/master/articles/images/solid-cs/starting-item-class.png)
+
+
+![](https://github.com/xerocrypt/xerocrypt.github.io/blob/master/articles/images/solid-cs/base-item-class.png)
+
+
+![](https://github.com/xerocrypt/xerocrypt.github.io/blob/master/articles/images/solid-cs/item-class-extensions.png)
+
+
+
+
+
 ## Liskov substitution principle
 This principle is essentially all about base classes and derived classes. A way to make code reusable, so the programmer isn't creating the same function multiple times. Instead, the programmer uses instances of a base class where needed.
  
@@ -21,7 +40,15 @@ This principle is essentially all about base classes and derived classes. A way 
  
 Another general rule is derived classes shouldn't throw exceptions if their base classes don't. This is about being able to substitute a base class for a derived class, without modifying the base class. There should be no change in the program's behaviour is a base class is swapped for a derived class.
 
-![](https://github.com/xerocrypt/xerocrypt.github.io/blob/master/articles/images/solid-cs/extending-apicontroller-base.png)
+`class FileOperations : IRead, IWrite, ISave`
+
+`{`
+
+ `// All three methods here`
+
+`}`
+
+
 
 
 ## Interface segregation principle

@@ -51,7 +51,7 @@ One way to solve this would be to put each implementation within a separate inte
 ## Dependency Injection
 Here I'm using the constructor injection method to resolve the tight coupling between a WebAPI helper and a GetDbReader class. In this project, GetReader() is the method that executes SqlCommand() using the parameters passed from the helper method. I started out with the following code in Helper.cs:
 
-![](https://github.com/xerocrypt/xerocrypt.github.io/blob/master/articles/images/solid-cs/helper-with-injection.png)
+![](https://github.com/xerocrypt/xerocrypt.github.io/blob/master/articles/images/solid-cs/helper-before-injection.png)
 
 As we can see, GetLookupDataHelper() is dependent on an instance of GetDbReader(), which contains a method that implements the database reader function.
 

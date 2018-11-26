@@ -30,6 +30,8 @@ I could then add another class containing the additional properties that extend 
 
 ![](https://github.com/xerocrypt/xerocrypt.github.io/blob/master/articles/images/solid-cs/item-class-extensions.png)
 
+When executed, the software would construct this as a single data structure containing all the properties within the base class and derived class.
+
 
 ## Liskov substitution principle
 This principle is essentially all about base classes and derived classes. A way to make code reusable, so the programmer isn't creating the same function multiple times. Instead, the programmer uses instances of a base class where needed.

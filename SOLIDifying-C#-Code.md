@@ -37,33 +37,26 @@ This principle essentially seems an extension of the previous one. A derived cla
 In other words, a program's behaviour should remain unchanged if the reference to a base class was substituted with a duplicate of its code.
 
 
-## Interface segregation principle
-Apparently 'many client-specific interfaces are better than one general-purpose interface'. I think it refers to having multiple entry points, each for something specific. If the other principles are followed, it should be more straightforward to trace the code for each entry point and modify it as required. The other idea here is that clients shouldn't have dependencies on components it doesn't use.
- 
-This principle is applied by breaking down large interfaces into smaller specific ones.
-Say, for example, we have a large interface. A problem with that interface could break the interoperability with clients that don't use the affected part of that interface. Conversely, if the interface was broken down into smaller interfaces, the problem would be isolated and would have more limited effects on the clients.
+## Interface Segregation
+A client shouldn't be dependent on things it doesn't use. This form of dependency could be inadvertently created if we're setting up an interface with multiple methods.
+Imagine an interface called '_IFileOperations_' that contains three implementations: _Read()_, _Write()_ and _Save()_, that respectively implements three operations, read file, write to file and save file. Any client calling that interface would need to do something with all three implementations, even if only one is needed, or throw a 'not implemented' exception.
 
-This principle also creates layers of abstraction to reduce dependencies. You could design the software to have interfaces and implementation classes - interfaces describe the intention, and implementation classes perform the intended task.
-If this principle is followed, a developer shouldn't need to be concerned with the details of how a feature works, but only with what the feature does. The developer should be able to make use of the function/component purely by its interface. The implementation could also be changed without breaking the software.
-This information hiding is referred to as 'encapsulation'.
+One way to solve this would be to put each implementation within a separate interface, _IRead_, _IWrite_ and _ISave_. Or we could logically map interface names to implementations. e.g.
 
+`class FileOperations : IRead, IWrite, ISave`
 
-## Dependency inversion principle
-A program should depend upon abstractions instead of depending on concretions. In other words, the program should be dependent on the higher-level stuff instead of the low-level components. It's easy to see why.
-Everything should be determined on what the abstractions specify the program should do.
- 
-In practice this refers to the decoupling or loose coupling of software modules. This is referred to as 'dependency inversion' because it inverts the way people think about object-oriented programming.
-Traditionally the higher-level functioning of a program depend on the lower level components that perform tasks. A defect in the lower-level could therefore break the high-level functions. Plus it limits the potential for re-using modules.
-One way to solve this is to add a mediation layer (or interface) between the high and low-level components.
+`{ // Implementations here //}`
 
 
-![](https://github.com/xerocrypt/xerocrypt.github.io/blob/master/articles/images/solid-cs/helper-before-injection.png)
+## Dependency Injection
+Here I'm using the constructor injection method to resolve the tight coupling between a WebAPI helper and a GetDbReader class. In this project, GetReader() is the method that executes SqlCommand() using the parameters passed from the helper method. I started out with the following code in Helper.cs:
 
+![](https://github.com/xerocrypt/xerocrypt.github.io/blob/master/articles/images/solid-cs/helper-with-injection.png)
+
+As we can see, GetLookupDataHelper() is dependent on an instance of GetDbReader(), which contains a method that implements the database reader function.
 
 ![](https://github.com/xerocrypt/xerocrypt.github.io/blob/master/articles/images/solid-cs/getdbreader-before-injection.png)
 
 
-![](https://github.com/xerocrypt/xerocrypt.github.io/blob/master/articles/images/solid-cs/getdbreader-with-interface.png)
 
 
-![](https://github.com/xerocrypt/xerocrypt.github.io/blob/master/articles/images/solid-cs/helper-with-injection.png)

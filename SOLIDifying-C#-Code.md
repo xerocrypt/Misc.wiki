@@ -57,6 +57,10 @@ As we can see, GetLookupDataHelper() is dependent on an instance of GetDbReader(
 
 ![](https://github.com/xerocrypt/xerocrypt.github.io/blob/master/articles/images/solid-cs/getdbreader-before-injection.png)
 
+It is possible to use a form of dependency injection here, so the helper class and GetDbReader() aren't so tightly coupled. I added an interface called 'IGetDbReader' and declared the GetDbReader class as a member of it. After the interface is created, the helper instantiates it:
 
+![](https://github.com/xerocrypt/xerocrypt.github.io/blob/master/articles/images/solid-cs/getdbreader-with-interface.png)
 
+Getting the helper method to use the interface was easy, a simple matter of changing a line so that the interface was instantiated as 'getDbReader'.
 
+![](https://github.com/xerocrypt/xerocrypt.github.io/blob/master/articles/images/solid-cs/helper-with-injection.png)

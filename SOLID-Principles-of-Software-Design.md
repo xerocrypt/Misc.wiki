@@ -21,17 +21,7 @@ This principle is essentially all about base classes and derived classes. A way 
  
 Another general rule is derived classes shouldn't throw exceptions if their base classes don't. This is about being able to substitute a base class for a derived class, without modifying the base class. There should be no change in the program's behaviour is a base class is swapped for a derived class.
 
-
-public class GetLookupDataController : ApiController
-{
-  LookupDataHelper GetLookupDataHelper = new LookupDataHelper();
-
-  public GetLookupDataResponse Get(string code, bool validItemsOnly)
-  {
-    var result = GetLookupDataHelper.GetLookupDataHelper(code, validItemsOnly);
-    return result;
-  }
-}
+![](https://github.com/xerocrypt/xerocrypt.github.io/blob/master/articles/images/solid-cs/extending-apicontroller-base.png)
 
 
 ## Interface segregation principle

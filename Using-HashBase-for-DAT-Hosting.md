@@ -6,6 +6,8 @@ Next, register an account with HashBase.io. There isn't much in the way of accou
 
 The information for deployment is actually on their GitHub page, not the HashBase site. The following configurations need to be added to _dat.json_:
 
+`{`
+
 `"title": "SAPPHIRE-DAT"`
 
 `"dir": "./.hashbase"`
@@ -24,6 +26,8 @@ The information for deployment is actually on their GitHub page, not the HashBas
 
 `"down": "1mb"`
 
+`}`
+
 
 This was enough to make the site reachable at dat:sapphire-dat.hashbase.io after re-uploading the archive.
 
@@ -33,16 +37,23 @@ Probably need to add this line also:
 If you want to enable HTTPS, HashBase can sort the certificate provisioning if the following lines are also added:
 
 `letsencrypt:`
+
   `debug: false`
+
   `agreeTos: true`
+
   `email: 'foo@bar.com'`
 
-Hashbase uses Json Web Tokens to manage sessions. You absolutely must replace the secret with a random string before deployment.
+If you want to configure the way HashBase handles JSON Web Tokens for the site, add/modify the following lines:
 
 `sessions:`
-  `algorithm: HS256                # probably dont update this`
-  `secret: THIS MUST BE REPLACED!  # put something random here`
-  `expiresIn: 1h                   # how long do sessions live?`
+
+  `algorithm: HS256`
+
+  `secret: THIS MUST BE REPLACED!`
+
+  `expiresIn: 1h`
+
 
 
 ## References

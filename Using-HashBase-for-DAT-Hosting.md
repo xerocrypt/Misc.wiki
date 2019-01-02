@@ -7,14 +7,23 @@ Next, register an account with HashBase.io. There isn't much in the way of accou
 The information for deployment is actually on their GitHub page, not the HashBase site. The following configurations need to be added to _dat.json_:
 
 `"title": "SAPPHIRE-DAT"`
+
 `"dir": "./.hashbase"`
+
 `"brandname": "Hashbase"`
+
 `"hostame": "hashbase.local"`
+
 `"port": "8080"`
+
 `"csrf": "true"`
+
 `"bandwidthLimit":`
+
 `"up": "1mb"`
+
 `"down": "1mb"`
+
 
 This was enough to make the site reachable at dat:sapphire-dat.hashbase.io after re-uploading the archive.
 

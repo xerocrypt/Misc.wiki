@@ -1,5 +1,3 @@
-# Development Documentation
-
 ## Design Principles
 While FaceBook and conventional social media sites are suggested as alternatives to in-person meetings, there are drawbacks.
 FaceBook initially began as a project to connect those within a campus community, much like MyCommunity Diary, but had since evolved into something very different. It is difficult to maintain a sense of community and connection on a system with millions of users.
